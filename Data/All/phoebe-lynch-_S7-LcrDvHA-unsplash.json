@@ -1,0 +1,82 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          629.5769230769233,
+          2490.4615384615386
+        ],
+        [
+          1368.0384615384617,
+          5075.076923076923
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1468.0384615384617,
+          2259.6923076923076
+        ],
+        [
+          2206.5,
+          4936.615384615385
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2391.1153846153848,
+          2505.846153846154
+        ],
+        [
+          2998.8076923076924,
+          5105.846153846153
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          3206.5,
+          2282.769230769231
+        ],
+        [
+          3975.730769230769,
+          5144.307692307692
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "phoebe-lynch-_S7-LcrDvHA-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5304,
+  "imageWidth": 4413
+}

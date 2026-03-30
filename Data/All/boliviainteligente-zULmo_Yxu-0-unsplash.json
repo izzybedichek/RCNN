@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          894.9999999999999,
+          350.0
+        ],
+        [
+          2951.25,
+          1481.25
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "boliviainteligente-zULmo_Yxu-0-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2400,
+  "imageWidth": 3840
+}

@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1088.0,
+          788.0000000000002
+        ],
+        [
+          4978.0,
+          3328.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "thibault-penin-SwKf1x2_hRo-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4016,
+  "imageWidth": 6016
+}

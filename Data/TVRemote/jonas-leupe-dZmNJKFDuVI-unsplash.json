@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          2130.0,
+          1720.0
+        ],
+        [
+          3680.0,
+          3870.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "jonas-leupe-dZmNJKFDuVI-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4160,
+  "imageWidth": 6240
+}

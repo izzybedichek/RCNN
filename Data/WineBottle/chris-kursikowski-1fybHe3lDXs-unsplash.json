@@ -1,0 +1,64 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          452.45238095238096,
+          1314.4999999999998
+        ],
+        [
+          2495.309523809524,
+          2181.1666666666665
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          247.69047619047612,
+          2724.023809523809
+        ],
+        [
+          1425.8050495365933,
+          3429.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2119.1190476190477,
+          438.3095238095236
+        ],
+        [
+          557.2142857142857,
+          0.2142857142855199
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "chris-kursikowski-1fybHe3lDXs-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3429,
+  "imageWidth": 2743
+}

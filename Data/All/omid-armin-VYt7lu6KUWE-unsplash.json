@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          833.1923076923076,
+          1446.1923076923076
+        ],
+        [
+          2225.5,
+          2869.269230769231
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "omid-armin-VYt7lu6KUWE-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5477,
+  "imageWidth": 3651
+}

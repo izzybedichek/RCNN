@@ -1,0 +1,46 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          1676.25,
+          393.75
+        ],
+        [
+          3220.0,
+          1900.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "Remote",
+      "points": [
+        [
+          813.7499999999999,
+          856.25
+        ],
+        [
+          2213.75,
+          1937.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "vertex-designs-II0g2jVCaKg-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2400,
+  "imageWidth": 3840
+}

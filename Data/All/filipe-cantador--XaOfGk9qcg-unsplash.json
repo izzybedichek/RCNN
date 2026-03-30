@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          2033.3333333333335,
+          3666.666666666667
+        ],
+        [
+          2983.3333333333335,
+          4083.333333333334
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "filipe-cantador--XaOfGk9qcg-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 6000,
+  "imageWidth": 4000
+}

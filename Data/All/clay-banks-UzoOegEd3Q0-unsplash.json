@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1011.315789473684,
+          540.2105263157894
+        ],
+        [
+          2311.315789473684,
+          3319.157894736842
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "clay-banks-UzoOegEd3Q0-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3712,
+  "imageWidth": 2970
+}

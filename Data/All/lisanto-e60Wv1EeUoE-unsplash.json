@@ -1,0 +1,46 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1408.3333333333335,
+          958.3333333333334
+        ],
+        [
+          2475.0,
+          5050.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          766.6666666666666,
+          1483.3333333333335
+        ],
+        [
+          1366.6666666666665,
+          3683.3333333333335
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "lisanto-e60Wv1EeUoE-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 6000,
+  "imageWidth": 4000
+}

@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          1569.2857142857142,
+          1208.2857142857144
+        ],
+        [
+          2219.2857142857147,
+          3529.7142857142853
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "manthan-gajjar-NcVPfUEmJ2s-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4888,
+  "imageWidth": 3910
+}

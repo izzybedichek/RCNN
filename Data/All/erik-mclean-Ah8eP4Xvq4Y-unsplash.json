@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          766.6666666666667,
+          2.6666666666667425
+        ],
+        [
+          2286.666666666667,
+          936.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "erik-mclean-Ah8eP4Xvq4Y-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2832,
+  "imageWidth": 4240
+}

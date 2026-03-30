@@ -1,0 +1,64 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          1252.3809523809525,
+          336.3571428571429
+        ],
+        [
+          1800.0000000000002,
+          1731.5952380952383
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "Remote",
+      "points": [
+        [
+          1823.8095238095239,
+          245.8809523809524
+        ],
+        [
+          2242.8571428571427,
+          1636.357142857143
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "Remote",
+      "points": [
+        [
+          2219.047619047619,
+          455.4047619047619
+        ],
+        [
+          2604.7619047619046,
+          1607.7857142857144
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "kelly-sikkema-HprPUHnjDgk-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 1987,
+  "imageWidth": 3000
+}

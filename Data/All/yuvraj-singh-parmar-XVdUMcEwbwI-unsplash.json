@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          564.2105263157895,
+          667.3684210526317
+        ],
+        [
+          1780.0,
+          1556.842105263158
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "yuvraj-singh-parmar-XVdUMcEwbwI-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3840,
+  "imageWidth": 2160
+}

@@ -1,0 +1,82 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1758.3333333333335,
+          1441.6666666666667
+        ],
+        [
+          2641.6666666666665,
+          4641.666666666667
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2741.6666666666665,
+          2033.3333333333335
+        ],
+        [
+          3900.0000000000005,
+          4908.333333333334
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          691.6666666666666,
+          1466.6666666666667
+        ],
+        [
+          1766.6666666666665,
+          4533.333333333334
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          100.0,
+          1933.3333333333335
+        ],
+        [
+          1591.6666666666665,
+          5200.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "albert-vincent-wu-Day9Xhsx6gA-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 6000,
+  "imageWidth": 4000
+}

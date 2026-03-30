@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2575.0,
+          16.666666666666742
+        ],
+        [
+          4752.777777777778,
+          3838.8888888888887
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "ali-mkumbwa-1DpcAEPwhB4-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4500,
+  "imageWidth": 6750
+}

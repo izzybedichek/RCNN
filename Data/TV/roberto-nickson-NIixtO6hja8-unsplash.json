@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1362.4615384615383,
+          2136.0
+        ],
+        [
+          2177.8461538461534,
+          2636.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "roberto-nickson-NIixtO6hja8-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5472,
+  "imageWidth": 3648
+}

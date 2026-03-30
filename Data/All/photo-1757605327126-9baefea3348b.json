@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1066.6666666666667,
+          514.2857142857142
+        ],
+        [
+          1938.0952380952383,
+          1071.4285714285716
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "photo-1757605327126-9baefea3348b.jpeg",
+  "imageData": null,
+  "imageHeight": 2000,
+  "imageWidth": 3000
+}

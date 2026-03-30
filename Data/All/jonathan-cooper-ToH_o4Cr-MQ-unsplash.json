@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          338.0000000000001,
+          2200.5
+        ],
+        [
+          2756.75,
+          3831.75
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "jonathan-cooper-ToH_o4Cr-MQ-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4426,
+  "imageWidth": 2951
+}

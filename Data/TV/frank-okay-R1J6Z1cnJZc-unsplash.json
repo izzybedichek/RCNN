@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1416.8888888888887,
+          1274.2222222222222
+        ],
+        [
+          2228.0,
+          1779.7777777777778
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "frank-okay-R1J6Z1cnJZc-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2304,
+  "imageWidth": 3456
+}

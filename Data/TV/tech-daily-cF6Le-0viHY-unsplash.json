@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          289.35294117647055,
+          239.794117647059
+        ],
+        [
+          3283.470588235294,
+          2275.088235294118
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "tech-daily-cF6Le-0viHY-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2409,
+  "imageWidth": 3614
+}

@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1678.136363636364,
+          1058.3181818181818
+        ],
+        [
+          3987.227272727273,
+          2503.772727272727
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "jonas-leupe-XE6PBDd7_FQ-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3753,
+  "imageWidth": 5629
+}

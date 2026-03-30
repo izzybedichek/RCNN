@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1.7692307692308304,
+          1787.269230769231
+        ],
+        [
+          1271.0,
+          2771.8846153846152
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "minh-pham-Y6HuHkhrKYU-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5313,
+  "imageWidth": 3542
+}

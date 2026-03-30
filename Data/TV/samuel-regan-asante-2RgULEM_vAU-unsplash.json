@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1442.3333333333333,
+          706.0
+        ],
+        [
+          3834.0,
+          2222.666666666667
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "samuel-regan-asante-2RgULEM_vAU-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3512,
+  "imageWidth": 5268
+}

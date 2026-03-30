@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2009.0,
+          851.0000000000002
+        ],
+        [
+          3669.0,
+          6481.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "j-mckinney-zIo9Fbh8qJc-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 7082,
+  "imageWidth": 5058
+}

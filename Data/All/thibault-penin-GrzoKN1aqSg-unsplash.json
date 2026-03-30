@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1108.0,
+          788.0000000000002
+        ],
+        [
+          4928.0,
+          3298.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "thibault-penin-GrzoKN1aqSg-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4016,
+  "imageWidth": 6016
+}

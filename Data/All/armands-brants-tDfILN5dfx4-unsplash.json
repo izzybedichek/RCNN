@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1662.2142857142858,
+          570.5
+        ],
+        [
+          3397.9285714285716,
+          3934.7857142857138
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "armands-brants-tDfILN5dfx4-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4941,
+  "imageWidth": 3953
+}

@@ -1,0 +1,64 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1319.8333333333335,
+          996.6666666666665
+        ],
+        [
+          2536.5,
+          5521.666666666667
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          3486.5000000000005,
+          1421.6666666666665
+        ],
+        [
+          3919.8333333333335,
+          5280.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          369.83333333333337,
+          1146.6666666666665
+        ],
+        [
+          1311.5,
+          5813.333333333334
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "adrien-brun-9l7izWPKqlM-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5960,
+  "imageWidth": 3973
+}

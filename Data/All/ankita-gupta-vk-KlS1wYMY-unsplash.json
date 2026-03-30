@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1201.6666666666665,
+          659.9999999999999
+        ],
+        [
+          2551.6666666666665,
+          5135.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "ankita-gupta-vk-KlS1wYMY-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5820,
+  "imageWidth": 3970
+}

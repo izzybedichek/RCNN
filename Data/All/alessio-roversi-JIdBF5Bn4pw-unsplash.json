@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          8.727272727272549,
+          94.5454545454545
+        ],
+        [
+          2545.090909090909,
+          3076.363636363637
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "alessio-roversi-JIdBF5Bn4pw-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3080,
+  "imageWidth": 5472
+}

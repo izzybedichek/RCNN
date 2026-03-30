@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1390.1538461538464,
+          250.99999999999977
+        ],
+        [
+          3974.769230769231,
+          1904.8461538461536
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "marques-kaspbrak-n1amn-SHKzw-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3102,
+  "imageWidth": 4688
+}

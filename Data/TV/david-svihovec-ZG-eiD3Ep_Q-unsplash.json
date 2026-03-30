@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          423.94444444444446,
+          1106.3333333333333
+        ],
+        [
+          1946.1666666666667,
+          2006.3333333333335
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "david-svihovec-ZG-eiD3Ep_Q-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3946,
+  "imageWidth": 2959
+}

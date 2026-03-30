@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          967.5,
+          967.6666666666666
+        ],
+        [
+          2300.833333333333,
+          4301.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "aesop-wines-cVYZpp7amEs-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4762,
+  "imageWidth": 3175
+}

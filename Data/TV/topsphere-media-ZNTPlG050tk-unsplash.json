@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1327.2142857142856,
+          172.42857142857156
+        ],
+        [
+          3162.928571428571,
+          1993.857142857143
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "topsphere-media-ZNTPlG050tk-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2102,
+  "imageWidth": 4483
+}

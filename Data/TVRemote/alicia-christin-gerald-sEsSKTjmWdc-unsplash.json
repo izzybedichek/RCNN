@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          1610.7500000000002,
+          1034.25
+        ],
+        [
+          3210.75,
+          2428.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "alicia-christin-gerald-sEsSKTjmWdc-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2656,
+  "imageWidth": 3984
+}

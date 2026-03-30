@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2580.7272727272725,
+          862.9090909090905
+        ],
+        [
+          3026.181818181818,
+          2135.6363636363635
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "alexandra-torro-sr7Jv_aKnII-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3744,
+  "imageWidth": 5616
+}

@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          1266.3333333333333,
+          1132.9999999999998
+        ],
+        [
+          2591.3333333333335,
+          5308.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "wang-binghua-P3LKE6Zyefo-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 6016,
+  "imageWidth": 4016
+}

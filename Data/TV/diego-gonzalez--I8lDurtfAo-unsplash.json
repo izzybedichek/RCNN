@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          945.5000000000002,
+          610.2500000000001
+        ],
+        [
+          3651.75,
+          2366.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "diego-gonzalez--I8lDurtfAo-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3008,
+  "imageWidth": 4016
+}

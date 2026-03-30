@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2270.909090909091,
+          5147.272727272728
+        ],
+        [
+          1525.4545454545455,
+          2820.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "michael-kyule-S9BUuwTY9Sc-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 6240,
+  "imageWidth": 4160
+}

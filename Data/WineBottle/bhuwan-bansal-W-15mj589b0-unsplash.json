@@ -1,0 +1,352 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          857.1428571428571,
+          1657.1428571428576
+        ],
+        [
+          1057.142857142857,
+          3078.571428571429
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1057.142857142857,
+          1657.1428571428576
+        ],
+        [
+          1328.5714285714284,
+          3171.4285714285716
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1349.9999999999998,
+          1692.8571428571431
+        ],
+        [
+          1685.7142857142856,
+          3342.857142857143
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1721.4285714285713,
+          1750.0000000000005
+        ],
+        [
+          2149.9999999999995,
+          3364.2857142857147
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2107.142857142857,
+          1757.1428571428576
+        ],
+        [
+          2507.142857142857,
+          3378.571428571429
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2521.428571428571,
+          1807.1428571428576
+        ],
+        [
+          2778.5714285714284,
+          3428.571428571429
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2785.7142857142853,
+          1807.1428571428576
+        ],
+        [
+          3028.5714285714284,
+          3335.714285714286
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2849.9999999999995,
+          1771.4285714285718
+        ],
+        [
+          3171.428571428571,
+          3235.714285714286
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1099.9999999999998,
+          3114.2857142857147
+        ],
+        [
+          1464.2857142857142,
+          3992.857142857143
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1314.2857142857142,
+          3142.857142857143
+        ],
+        [
+          1678.5714285714284,
+          3942.857142857143
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1578.5714285714284,
+          3092.857142857143
+        ],
+        [
+          2014.2857142857142,
+          3957.1428571428573
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1985.7142857142853,
+          3214.2857142857147
+        ],
+        [
+          2364.285714285714,
+          4092.857142857143
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "Remote",
+      "points": [
+        [
+          2307.142857142857,
+          3171.4285714285716
+        ],
+        [
+          2664.285714285714,
+          4135.714285714286
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2299.9999999999995,
+          3150.0
+        ],
+        [
+          2678.5714285714284,
+          4157.142857142857
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2549.9999999999995,
+          3157.1428571428573
+        ],
+        [
+          2928.5714285714284,
+          4042.857142857143
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1471.4285714285713,
+          3914.285714285714
+        ],
+        [
+          1671.4285714285713,
+          4728.571428571428
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1664.285714285714,
+          3950.0
+        ],
+        [
+          2035.7142857142853,
+          4935.714285714285
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1942.8571428571427,
+          3878.571428571429
+        ],
+        [
+          2378.5714285714284,
+          4907.142857142857
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2299.9999999999995,
+          4000.0
+        ],
+        [
+          2557.142857142857,
+          4850.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "bhuwan-bansal-W-15mj589b0-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5000,
+  "imageWidth": 4000
+}

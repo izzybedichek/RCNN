@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1070.5769230769233,
+          2455.9615384615386
+        ],
+        [
+          2955.1923076923076,
+          3209.8076923076924
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "rico-van-de-voorde-FBunk9eI1ZE-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5235,
+  "imageWidth": 3495
+}

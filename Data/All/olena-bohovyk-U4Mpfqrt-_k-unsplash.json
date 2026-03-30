@@ -1,0 +1,64 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          390.0,
+          647.5
+        ],
+        [
+          1345.0,
+          1377.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TV",
+      "points": [
+        [
+          1670.0,
+          832.5
+        ],
+        [
+          2455.0,
+          1412.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TV",
+      "points": [
+        [
+          2320.0,
+          492.5
+        ],
+        [
+          3130.0,
+          1252.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "olena-bohovyk-U4Mpfqrt-_k-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2075,
+  "imageWidth": 3130
+}

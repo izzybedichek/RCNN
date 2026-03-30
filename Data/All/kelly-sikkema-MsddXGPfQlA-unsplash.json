@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          1253.6666666666665,
+          529.6111111111111
+        ],
+        [
+          2217.318849206349,
+          2037.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "kelly-sikkema-MsddXGPfQlA-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2037,
+  "imageWidth": 3474
+}

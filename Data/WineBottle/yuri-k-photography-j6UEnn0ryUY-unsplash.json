@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1040.1666666666665,
+          152.33333333333314
+        ],
+        [
+          2440.1666666666665,
+          5069.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "yuri-k-photography-j6UEnn0ryUY-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5688,
+  "imageWidth": 3597
+}

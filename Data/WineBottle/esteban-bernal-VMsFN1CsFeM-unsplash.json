@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          844.0882352941176,
+          1080.235294117647
+        ],
+        [
+          1638.2058823529412,
+          3139.0588235294117
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "esteban-bernal-VMsFN1CsFeM-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4184,
+  "imageWidth": 3347
+}

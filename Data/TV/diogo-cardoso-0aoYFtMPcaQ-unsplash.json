@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1217.7307692307695,
+          1685.0384615384617
+        ],
+        [
+          2248.5,
+          2369.653846153846
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "diogo-cardoso-0aoYFtMPcaQ-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5247,
+  "imageWidth": 3497
+}

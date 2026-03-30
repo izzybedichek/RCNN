@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          5.999999999999943,
+          2295.6666666666665
+        ],
+        [
+          1628.2222222222224,
+          3895.6666666666665
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "amit-a-v0h0n4u05RI-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4058,
+  "imageWidth": 2612
+}

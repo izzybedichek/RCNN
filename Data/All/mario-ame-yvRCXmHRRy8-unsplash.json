@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          716.6428571428575,
+          498.714285714286
+        ],
+        [
+          1845.2142857142858,
+          4670.142857142857
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "mario-ame-yvRCXmHRRy8-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5226,
+  "imageWidth": 3919
+}

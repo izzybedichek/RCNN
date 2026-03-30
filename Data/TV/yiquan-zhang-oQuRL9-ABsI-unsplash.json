@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1279.3235294117646,
+          918.4411764705883
+        ],
+        [
+          2273.4411764705883,
+          1600.7941176470588
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "yiquan-zhang-oQuRL9-ABsI-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2731,
+  "imageWidth": 3641
+}

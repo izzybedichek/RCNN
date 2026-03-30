@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          746.1666666666666,
+          236.33333333333337
+        ],
+        [
+          3401.7222222222226,
+          1925.2222222222222
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "steve-johnson-sms5WiXXxTA-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2306,
+  "imageWidth": 3459
+}

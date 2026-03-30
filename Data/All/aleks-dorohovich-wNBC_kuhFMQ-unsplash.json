@@ -1,0 +1,46 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          421.7142857142858,
+          371.0000000000001
+        ],
+        [
+          3100.285714285714,
+          2392.428571428571
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "TV",
+      "points": [
+        [
+          348.49999999999994,
+          171.0000000000001
+        ],
+        [
+          3111.0,
+          2339.75
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "aleks-dorohovich-wNBC_kuhFMQ-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2592,
+  "imageWidth": 3872
+}

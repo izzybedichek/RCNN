@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1418.0,
+          338.0
+        ],
+        [
+          2114.0,
+          1102.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "emmanuel-edward-0OkQyDUdgIg-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2500,
+  "imageWidth": 2500
+}

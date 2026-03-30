@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          1522.3333333333333,
+          2243.666666666667
+        ],
+        [
+          1869.0000000000002,
+          3090.3333333333335
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "lucas-de-moura-FUJq8zAb0J4-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4754,
+  "imageWidth": 3218
+}

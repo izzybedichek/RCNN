@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          4230.0,
+          2948.0
+        ],
+        [
+          964.3703703703704,
+          0.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "vinarija-perak-1m_fSCrVhvA-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3376,
+  "imageWidth": 6000
+}

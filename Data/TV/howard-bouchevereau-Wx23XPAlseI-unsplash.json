@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          2141.5000000000005,
+          1337.5
+        ],
+        [
+          3991.5000000000005,
+          2517.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "howard-bouchevereau-Wx23XPAlseI-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4095,
+  "imageWidth": 6143
+}

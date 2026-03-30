@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1403.8333333333333,
+          1030.166666666667
+        ],
+        [
+          3870.5,
+          2421.8333333333335
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "eye-speak-aIVayOQj5_M-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3527,
+  "imageWidth": 5291
+}

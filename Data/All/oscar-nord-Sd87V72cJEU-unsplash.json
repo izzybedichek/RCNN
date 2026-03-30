@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          538.8529411764706,
+          761.4705882352941
+        ],
+        [
+          2732.970588235294,
+          2043.8235294117646
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "oscar-nord-Sd87V72cJEU-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2970,
+  "imageWidth": 3713
+}

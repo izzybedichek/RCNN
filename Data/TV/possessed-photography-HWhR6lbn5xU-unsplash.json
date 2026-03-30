@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1440.1666666666665,
+          1197.4999999999998
+        ],
+        [
+          4331.833333333334,
+          3364.166666666667
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "possessed-photography-HWhR6lbn5xU-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3795,
+  "imageWidth": 4997
+}

@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          2031.8888888888891,
+          439.6111111111111
+        ],
+        [
+          5309.666666666667,
+          2495.166666666667
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "mahrous-houses-GHX68AmE1gQ-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4457,
+  "imageWidth": 6686
+}

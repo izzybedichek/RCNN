@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          693.3333333333334,
+          126.66666666666674
+        ],
+        [
+          3840.0000000000005,
+          2893.3333333333335
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "bruna-araujo-ZLqk2cZ_HUY-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3120,
+  "imageWidth": 4160
+}

@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          989.0909090909091,
+          2856.363636363636
+        ],
+        [
+          3643.636363636364,
+          4674.545454545455
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "muhammed-ocal-hqDEDgXVhVo-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 6240,
+  "imageWidth": 4160
+}

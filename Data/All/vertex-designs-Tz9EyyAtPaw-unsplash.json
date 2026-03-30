@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          1013.7499999999999,
+          450.0
+        ],
+        [
+          2832.5,
+          2025.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "vertex-designs-Tz9EyyAtPaw-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2400,
+  "imageWidth": 3840
+}

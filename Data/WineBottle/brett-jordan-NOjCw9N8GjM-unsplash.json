@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          987.7500000000001,
+          187.7500000000001
+        ],
+        [
+          2031.5000000000002,
+          3356.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "brett-jordan-NOjCw9N8GjM-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3888,
+  "imageWidth": 3888
+}

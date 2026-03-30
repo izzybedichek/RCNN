@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          980.0000000000001,
+          2410.9090909090905
+        ],
+        [
+          2016.3636363636365,
+          5265.454545454546
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "bundo-kim-NvdK0mbYtJU-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 6240,
+  "imageWidth": 4160
+}

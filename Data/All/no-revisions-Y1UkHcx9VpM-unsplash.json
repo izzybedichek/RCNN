@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          16.307692307692264,
+          2274.4615384615386
+        ],
+        [
+          1970.153846153846,
+          3236.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "no-revisions-Y1UkHcx9VpM-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5472,
+  "imageWidth": 3648
+}

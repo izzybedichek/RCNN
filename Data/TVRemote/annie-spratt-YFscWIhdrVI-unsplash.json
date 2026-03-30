@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          1037.9285714285716,
+          1907.1428571428576
+        ],
+        [
+          1745.0714285714287,
+          3328.571428571429
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "annie-spratt-YFscWIhdrVI-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5000,
+  "imageWidth": 3333
+}

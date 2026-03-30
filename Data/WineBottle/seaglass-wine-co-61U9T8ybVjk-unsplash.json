@@ -1,0 +1,46 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1209.5238095238096,
+          842.8571428571429
+        ],
+        [
+          1466.6666666666667,
+          1647.6190476190475
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1809.5238095238096,
+          728.5714285714287
+        ],
+        [
+          2061.904761904762,
+          1509.5238095238094
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "seaglass-wine-co-61U9T8ybVjk-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2000,
+  "imageWidth": 3000
+}

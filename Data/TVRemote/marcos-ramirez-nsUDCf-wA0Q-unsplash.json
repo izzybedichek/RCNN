@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          2148.6153846153843,
+          1455.076923076923
+        ],
+        [
+          4840.923076923076,
+          3262.7692307692305
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "marcos-ramirez-nsUDCf-wA0Q-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3264,
+  "imageWidth": 4928
+}

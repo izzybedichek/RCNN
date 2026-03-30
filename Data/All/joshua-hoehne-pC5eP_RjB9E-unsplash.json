@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          349.0,
+          24.80769230769215
+        ],
+        [
+          1504.5930607853684,
+          3265.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "joshua-hoehne-pC5eP_RjB9E-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3265,
+  "imageWidth": 4898
+}

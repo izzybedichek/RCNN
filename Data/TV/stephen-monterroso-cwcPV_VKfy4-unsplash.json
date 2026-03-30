@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          1370.6666666666665,
+          847.666666666667
+        ],
+        [
+          2650.6666666666665,
+          1727.666666666667
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "stephen-monterroso-cwcPV_VKfy4-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2322,
+  "imageWidth": 4128
+}

@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          647.5384615384615,
+          253.7307692307693
+        ],
+        [
+          2001.3846153846157,
+          4784.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "wayne-hollman-pA1yC7vRVqo-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5369,
+  "imageWidth": 3572
+}

@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          799.3571428571429,
+          228.57142857142895
+        ],
+        [
+          1892.2142857142856,
+          4757.142857142857
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "mauro-lima-ZDNe2EfdaO0-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 5000,
+  "imageWidth": 2813
+}

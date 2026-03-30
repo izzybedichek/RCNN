@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          3007.2727272727275,
+          1138.181818181818
+        ],
+        [
+          3552.727272727273,
+          2656.363636363636
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "anna-hecker-cJdwPzls6kg-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3840,
+  "imageWidth": 5760
+}

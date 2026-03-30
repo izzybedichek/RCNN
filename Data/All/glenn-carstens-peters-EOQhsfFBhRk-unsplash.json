@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          2259.5,
+          1018.2500000000001
+        ],
+        [
+          4009.5,
+          2574.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "glenn-carstens-peters-EOQhsfFBhRk-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2674,
+  "imageWidth": 4019
+}

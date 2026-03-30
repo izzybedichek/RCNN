@@ -1,0 +1,82 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          379.50000000000017,
+          1463.0
+        ],
+        [
+          673.2500000000002,
+          2219.25
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          1329.5000000000002,
+          1781.75
+        ],
+        [
+          1629.5000000000002,
+          2488.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          2329.5,
+          1331.75
+        ],
+        [
+          2592.0,
+          2050.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          3210.75,
+          1531.75
+        ],
+        [
+          3498.25,
+          2294.25
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "martin-baron-lWp7hja8g2s-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3951,
+  "imageWidth": 3884
+}

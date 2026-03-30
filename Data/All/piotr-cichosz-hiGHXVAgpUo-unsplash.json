@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          1822.846153846154,
+          1084.4615384615386
+        ],
+        [
+          3010.3496021220158,
+          3292.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "piotr-cichosz-hiGHXVAgpUo-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3292,
+  "imageWidth": 4938
+}

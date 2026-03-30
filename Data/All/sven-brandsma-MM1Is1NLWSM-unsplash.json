@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          413.8235294117648,
+          1649.970588235294
+        ],
+        [
+          1507.9411764705883,
+          2455.8529411764703
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "sven-brandsma-MM1Is1NLWSM-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4147,
+  "imageWidth": 3110
+}

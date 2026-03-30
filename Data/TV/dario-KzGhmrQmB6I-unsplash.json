@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          452.0,
+          729.0
+        ],
+        [
+          1592.0,
+          1369.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "dario-KzGhmrQmB6I-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2826,
+  "imageWidth": 2120
+}

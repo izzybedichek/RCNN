@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          6.769230769230745,
+          184.0
+        ],
+        [
+          4012.7892307692305,
+          3168.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "james-yarema-dTa1LJAJvhI-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3168,
+  "imageWidth": 4752
+}

@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          171.1111111111109,
+          1184.4444444444446
+        ],
+        [
+          2960.0,
+          3873.333333333333
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "nicolas-j-leclercq-YSCxSThnqfA-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4480,
+  "imageWidth": 6720
+}

@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          770.909090909091,
+          2719.9999999999995
+        ],
+        [
+          4589.090909090909,
+          1101.8181818181815
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "ash-edmonds-LHlC2sl0Zxs-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3840,
+  "imageWidth": 5760
+}

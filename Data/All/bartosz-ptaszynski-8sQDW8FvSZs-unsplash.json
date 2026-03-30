@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "WineBottle",
+      "points": [
+        [
+          525.5294117647059,
+          276.6764705882354
+        ],
+        [
+          1731.4117647058824,
+          3841.382352941176
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "bartosz-ptaszynski-8sQDW8FvSZs-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 4071,
+  "imageWidth": 2204
+}

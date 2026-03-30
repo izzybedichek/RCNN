@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "TV",
+      "points": [
+        [
+          725.0,
+          262.0
+        ],
+        [
+          1431.25,
+          727.625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "jens-kreuter-ngMtsE5r9eI-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 1124,
+  "imageWidth": 2000
+}

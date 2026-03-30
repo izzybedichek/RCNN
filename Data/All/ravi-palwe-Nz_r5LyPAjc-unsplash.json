@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          1043.5454545454547,
+          435.090909090909
+        ],
+        [
+          2334.4545454545455,
+          3316.909090909091
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "ravi-palwe-Nz_r5LyPAjc-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 3852,
+  "imageWidth": 5778
+}

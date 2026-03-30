@@ -1,0 +1,28 @@
+{
+  "version": "6.0.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Remote",
+      "points": [
+        [
+          1332.0,
+          524.25
+        ],
+        [
+          2363.25,
+          1774.25
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "kelly-sikkema-RIPiTX__OeQ-unsplash.jpg",
+  "imageData": null,
+  "imageHeight": 2061,
+  "imageWidth": 3839
+}
