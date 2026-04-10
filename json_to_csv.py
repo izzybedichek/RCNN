@@ -11,7 +11,7 @@ with open(output_csv, "w", newline="") as f:
 
     # Writing a .csv file with rows containing "filename", "class", "xmin", "ymin", "xmax", "ymax"
     writer = csv.writer(f)
-    writer.writerow(["filename", "class", "xmin", "ymin", "xmax", "ymax"])
+    writer.writerow(["image", "label", "x1", "y1", "x2", "y2"])
 
     # just looking at annotated json files, not the original .jpgs
     for json_path in glob.glob(os.path.join(input_dir, "*.json")):
